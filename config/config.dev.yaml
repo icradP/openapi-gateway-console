@@ -1,0 +1,11 @@
+server:
+  host: 127.0.0.1
+  port: 8787
+
+provider:
+  name: staging-gateway
+  base_url: https://detection-karate-exceeding.ngrok-free.dev/v1
+  api_base: https://detection-karate-exceeding.ngrok-free.dev/v1
+  api_key: sk-2K3WW2KfcCrazyDay4VMe50QuicklyADfsdxCVX
+  model: gpt-6.2-sol
+  timeout_ms: 30000

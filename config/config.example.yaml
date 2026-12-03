@@ -1,0 +1,11 @@
+server:
+  host: 127.0.0.1
+  port: 8787
+
+provider:
+  name: openai-compatible
+  base_url: https://api.openai.com/v1
+  api_base: https://api.openai.com/v1
+  api_key: sk-your-api-key-here
+  model: gpt-6.2-sol
+  timeout_ms: 30000

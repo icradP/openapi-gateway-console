@@ -60,6 +60,7 @@ docker compose up -d --build
 ```text
 openapi-gateway-console/
 ├── config/          # 网关本地/测试配置
+├── examples/        # Python / CLI 调用示例
 ├── public/          # 控制台静态页面
 ├── scripts/         # 命令行连通性冒烟脚本
 ├── src/             # 网关服务与上游客户端

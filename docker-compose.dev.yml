@@ -1,0 +1,15 @@
+services:
+  gateway:
+    build: .
+    container_name: openapi-gateway-dev
+    ports:
+      - "8787:8787"
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "8787"
+      OPENAI_BASE_URL: "https://detection-karate-exceeding.ngrok-free.dev/v1"
+      OPENAI_API_BASE: "https://detection-karate-exceeding.ngrok-free.dev/v1"
+      OPENAI_API_KEY: "sk-2K3WW2KfcCrazyDay4VMe50QuicklyADfsdxCVX"
+      DEFAULT_MODEL: "gpt-6.2-sol"
+      UPSTREAM_TIMEOUT_MS: "30000"
+    restart: unless-stopped
