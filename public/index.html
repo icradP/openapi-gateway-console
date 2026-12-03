@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenAPI Gateway Console</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot" aria-hidden="true"></span>
+      <strong>OpenAPI Gateway Console</strong>
+    </div>
+    <span id="profile-tag" class="badge">loading</span>
+  </header>
+
+  <main class="container">
+    <section class="grid">
+      <article class="card">
+        <h2>上游网关状态</h2>
+        <dl class="kv">
+          <div><dt>Upstream</dt><dd id="upstream" class="mono">—</dd></div>
+          <div><dt>Default Model</dt><dd id="default-model" class="mono">—</dd></div>
+          <div><dt>API Key</dt><dd id="key-preview" class="mono">—</dd></div>
+        </dl>
+        <div class="actions">
+          <button id="refresh-models" type="button">拉取模型目录</button>
+          <span id="models-status" class="muted"></span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>流式连通性探测</h2>
+        <form id="probe-form" class="probe-form">
+          <input id="probe-prompt" type="text" value="ping" placeholder="输入测试内容">
+          <button id="probe-btn" type="submit" class="primary">发起探测</button>
+        </form>
+        <pre id="probe-output" class="output">尚未发起测试</pre>
+      </article>
+    </section>
+
+    <section class="card">
+      <div class="row-head">
+        <h2>可用模型</h2>
+        <span id="model-count" class="muted mono">0</span>
+      </div>
+      <div id="model-list" class="chips"></div>
+    </section>
+  </main>
+</body>
+</html>

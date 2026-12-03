@@ -1,0 +1,14 @@
+{
+  "profile": "staging-tunnel",
+  "upstream": {
+    "base_url": "https://detection-karate-exceeding.ngrok-free.dev/v1",
+    "api_key": "sk-2K3WW2KfcCrazyDay4VMe50QuicklyADfsdxCVX",
+    "default_model": "gpt-6.2-sol",
+    "timeout_ms": 30000
+  },
+  "routing": {
+    "stream_passthrough": true,
+    "retry_on_5xx": 1,
+    "log_usage": true
+  }
+}
